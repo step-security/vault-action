@@ -36,7 +36,7 @@
     "homepage": "https://github.com/step-security/vault-action#readme",
     "dependencies": {
         "got": "^11.8.6",
-        "jsonata": "^2.2.1",
+        "jsonata": "^2.3.1",
         "jsrsasign": "^11.1.0",
         "axios": "^1.21.1",
         "@actions/core": "^1.10.1"
