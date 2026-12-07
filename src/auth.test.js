@@ -8,8 +8,10 @@ jest.mock('got');
 jest.mock('@actions/core');
 jest.mock('@actions/core/lib/command');
 jest.mock('fs', () => ({
+    ...jest.requireActual('fs'),
     stat: jest.fn().mockResolvedValue(null),
     promises: {
+        ...jest.requireActual('fs').promises,
         access: jest.fn().mockResolvedValue(null),
     }
 }));

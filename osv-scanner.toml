@@ -1,0 +1,3 @@
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "Dev-only transitive dependency of jest (glob/minimatch), test tooling not shipped in dist. No patched version reachable without overrides."
